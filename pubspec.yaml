@@ -1,0 +1,21 @@
+name: complete_form_app
+description: A complete form example app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.19.0  # للتاريخ والوقت
+  crypto: ^3.0.3  # لحساب الـ Hash
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
